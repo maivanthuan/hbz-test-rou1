@@ -1,0 +1,84 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  min-width: 560px;
+}
+h1 {
+  text-transform: uppercase;
+  margin: 0 0 20px 0;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+.input-group input {
+  width: 60px;
+  padding: 4px;
+}
+.controls {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  width: 100%;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+}
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.play-area {
+  width: 500px;
+  height: 500px;
+  border: 2px solid #333;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+}
+
+.circle {
+  width: 40px;
+  height: 40px;
+  border: 1px solid black;
+  border-radius: 50%;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  cursor: pointer;
+  transition:
+    opacity 2s ease-out,
+    background-color 0.3s;
+  user-select: none;
+}
+
+.circle.fading {
+  opacity: 0;
+  background-color: #ff9999;
+}
+
+.game-over .circle {
+  background-color: red !important;
+  pointer-events: none;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+}
